@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* 1. 强制全局黑色背景，营造恐怖氛围 */
+body {
+  background-color: #000000;
+  color: #ffffff;
+  
+  /* 2. 禁止出现滚动条，因为游戏通常是单屏固定的 */
+  overflow: hidden; 
+  
+  /* 3. 字体设置 (可选，Tailwind 会自动处理，这里作为保底) */
+  font-family: Arial, Helvetica, sans-serif;
+  
+  /* 4. 确保占满全屏 */
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* 如果你的游戏有一些自定义动画需要全局定义，可以写在这里 */
